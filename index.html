@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Жасмин — репетитор английского для детей 1–5 класса</title>
+<meta name="description" content="Индивидуальные онлайн-уроки английского для детей 1–5 класса. Третий год преподаю: два года в онлайн-школе «Тетрика», теперь — свои ученики.">
+<meta property="og:title" content="Жасмин — репетитор английского для детей 1–5 класса">
+<meta property="og:description" content="Онлайн, один на один. 900 ₽ за 55 минут, пакет из 10 уроков — 850 ₽ за урок.">
+<meta property="og:image" content="img/photo.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pangolin&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:"NunitoX";src:url(fonts/Nunito-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
+:root{
+  --paper:#ffffff; --grid:#d6e4fb; --ink:#14224a; --soft:#56628a;
+  --blue:#2f6bff; --navy:#1d3b8f; --mint:#2fc28a; --pink:#ff6fa0; --sun:#ffd23f; --sky:#5ec2ff; --red:#e8323c;
+  --hand:"Pangolin","Comic Sans MS",cursive;
+  --round:"NunitoX","Nunito","Trebuchet MS",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  background:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+  background-size:24px 24px;}
+body::before{content:"";position:fixed;top:0;bottom:0;left:56px;width:2px;background:#ff8f98;opacity:.8;z-index:0}
+a{color:inherit}
+img{max-width:100%}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px 0 84px;position:relative;z-index:1}
+h1,h2,h3{font-family:var(--round);font-weight:800;line-height:1.15;margin:0}
+.hand{font-family:var(--hand)}
+.mark{background:linear-gradient(transparent 52%,var(--sun) 52%,var(--sun) 92%,transparent 92%);padding:0 .1em}
+.btn{display:inline-flex;align-items:center;gap:.5em;font-family:var(--round);font-weight:800;font-size:18px;text-decoration:none;
+  padding:14px 22px;border:3px solid var(--ink);border-radius:16px;background:var(--blue);color:#fff;box-shadow:4px 4px 0 var(--ink);
+  transition:transform .12s,box-shadow .12s;cursor:pointer}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--ink)}
+.btn:active{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.ghost{background:#fff;color:var(--ink)}
+
+nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.93);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
+nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
+.logo{font-family:var(--round);font-weight:800;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo img{width:34px;height:42px;object-fit:contain}
+.logo b{color:var(--blue)}
+nav .links{display:flex;gap:18px;margin-left:auto;font-weight:600}
+nav .links a{text-decoration:none}
+nav .links a:hover{color:var(--blue)}
+nav .btn{padding:8px 14px;font-size:15px;border-radius:12px;box-shadow:3px 3px 0 var(--ink)}
+
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:56px 0 40px}
+.hello{font-family:var(--hand);font-size:30px;color:var(--blue);transform:rotate(-3deg);display:inline-block;margin-bottom:8px}
+.hero h1{font-size:clamp(38px,5.4vw,62px)}
+.hero p.lead{font-size:20px;color:var(--soft);margin:18px 0 26px;max-width:34ch}
+.hero .ctas{display:flex;gap:14px;flex-wrap:wrap}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.chip{font-weight:700;font-size:15px;padding:7px 14px;border:2px solid var(--ink);border-radius:999px;background:#fff}
+.chip:nth-child(1){background:#dff7ec}.chip:nth-child(2){background:#fff3c4}.chip:nth-child(3){background:#ffe1ec}.chip:nth-child(4){background:#dcebff}
+
+.photo-zone{position:relative;justify-self:center;width:min(360px,100%)}
+.polaroid{background:#fff;padding:14px 14px 56px;border:3px solid var(--ink);box-shadow:8px 8px 0 var(--blue);transform:rotate(3deg);position:relative}
+.polaroid img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;border:2px solid var(--ink)}
+.polaroid .cap{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-family:var(--hand);font-size:26px}
+.tape{position:absolute;width:110px;height:30px;background:rgba(94,194,255,.6);top:-14px;left:50%;transform:translateX(-50%) rotate(-4deg);border:1px dashed rgba(0,0,0,.15)}
+.foxy-peek{position:absolute;width:150px;right:-70px;bottom:-34px;transform:rotate(6deg);filter:drop-shadow(3px 3px 0 rgba(0,0,0,.12));animation:bob 3.2s ease-in-out infinite}
+.foxy-note{position:absolute;right:-175px;bottom:160px;font-family:var(--hand);font-size:21px;color:var(--navy);transform:rotate(8deg);white-space:nowrap}
+.foxy-note::after{content:"↓";display:block;text-align:center;font-size:28px;line-height:1}
+@keyframes bob{50%{transform:rotate(3deg) translateY(-8px)}}
+
+section{padding:56px 0}
+.sec-title{display:flex;align-items:baseline;gap:14px;margin-bottom:28px;flex-wrap:wrap}
+.sec-title h2{font-size:clamp(30px,3.6vw,42px)}
+.sec-title .hand{font-size:24px;color:var(--pink);transform:rotate(-2deg)}
+
+.diary{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:22px;box-shadow:5px 5px 0 var(--ink);position:relative}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{margin:0;color:var(--soft)}
+.big{font-family:var(--round);font-size:58px;line-height:1;color:var(--blue)}
+.big small{font-size:22px;color:var(--ink)}
+.stamp{position:absolute;top:-16px;right:16px;font-family:var(--hand);font-size:19px;background:var(--mint);color:#fff;border:2px solid var(--ink);border-radius:10px;padding:1px 10px;transform:rotate(5deg)}
+
+.mix{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
+.tile{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:18px 16px;position:relative}
+.tile .em{font-size:36px}
+.tile h3{font-size:18px;margin:6px 0 6px}
+.tile p{margin:0;color:var(--soft);font-size:15px}
+.tile:nth-child(odd){transform:rotate(-1deg)}.tile:nth-child(even){transform:rotate(1deg)}
+.tile.boring{background:#fff8d6}
+.tile .sticky{position:absolute;top:-14px;left:12px;font-family:var(--hand);font-size:16px;background:var(--ink);color:var(--sun);border-radius:8px;padding:0 8px;transform:rotate(-4deg);white-space:nowrap}
+.honest{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin-top:30px;background:#fff;border:3px dashed var(--ink);border-radius:22px;padding:18px 22px}
+.honest img{width:96px;height:120px;object-fit:contain}
+.honest p{margin:0;font-size:18px}
+.honest b{font-family:var(--round)}
+
+.works{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.work{background:#fff;border:3px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column}
+.work .top{padding:20px 22px;color:#fff;display:flex;align-items:center;gap:14px;font-family:var(--round);font-size:22px;font-weight:800;border-bottom:3px solid var(--ink)}
+.work .top .ico{font-size:38px}
+.work .body{padding:18px 22px 22px;color:var(--soft);flex:1}
+.work .body ul{margin:8px 0 0;padding-left:20px}
+.work .tag{display:inline-block;font-size:13px;font-weight:800;padding:3px 10px;border-radius:999px;border:2px solid var(--ink);background:#fff;color:var(--ink);margin-right:6px}
+.c1 .top{background:var(--pink)}.c2 .top{background:var(--navy)}.c3 .top{background:var(--sky)}.c4 .top{background:var(--mint)}
+
+.quiz{display:grid;grid-template-columns:200px 1fr;gap:26px;align-items:center}
+.quiz .fx{width:200px;height:250px;object-fit:contain;transition:transform .25s}
+.quiz .fx.jump{transform:translateY(-12px) rotate(-4deg)}
+.sheet{position:relative;background:#fff;border:3px solid var(--ink);border-radius:18px;padding:28px 30px 28px 58px;box-shadow:6px 6px 0 var(--sky);
+  background-image:repeating-linear-gradient(transparent 0 33px,#d6e4fb 33px 34px);background-position:0 20px;overflow:hidden}
+.sheet::before{content:"";position:absolute;left:38px;top:0;bottom:0;width:2px;background:#ff8f98}
+.q-count{font-weight:800;color:var(--blue);font-family:var(--round)}
+.q-text{font-family:var(--round);font-size:26px;margin:6px 0 16px}
+.opts{display:flex;flex-wrap:wrap;gap:12px}
+.opt{font:800 19px var(--round);padding:12px 20px;border:3px solid var(--ink);border-radius:14px;background:#fff;cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.opt:hover:not(:disabled){background:#fff3c4}
+.opt.ok{background:var(--mint);color:#fff}
+.opt.bad{color:#8a90a6;text-decoration:line-through;text-decoration-color:var(--red);text-decoration-thickness:3px}
+.opt:disabled{cursor:default}
+.pen{min-height:30px;margin-top:14px;font-family:var(--hand);font-size:23px;color:var(--red)}
+.qnext{margin-top:14px;display:none}
+.grade{position:absolute;right:34px;top:18px;font:64px/1 var(--hand);color:var(--red);transform:rotate(-12deg) scale(0);transition:transform .45s cubic-bezier(.3,1.6,.5,1)}
+.grade.on{transform:rotate(-12deg) scale(1)}
+.grade::after{content:"";position:absolute;inset:-4px -16px;border:3px solid var(--red);border-radius:50%;transform:rotate(10deg)}
+
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.pr{border:3px solid var(--ink);border-radius:24px;padding:26px;background:#fff;box-shadow:5px 5px 0 var(--ink);position:relative;overflow:hidden}
+.pr .l{font-family:var(--round);font-size:19px}
+.pr .sum{font-family:var(--round);font-size:56px;line-height:1;margin:14px 0 8px}
+.pr .sum span{font-size:20px}
+.pr p{margin:0;color:var(--soft)}
+.pr.trial{background:var(--sun)}
+.pr.trial p{color:var(--ink)}
+.pr.pack{background:var(--blue);color:#fff;transform:rotate(-1.5deg)}
+.pr.pack p{color:rgba(255,255,255,.9);max-width:60%}
+.pr.pack .flag{position:absolute;top:18px;right:-38px;background:var(--pink);color:#fff;font:800 13px var(--round);padding:4px 44px;transform:rotate(35deg);border-block:2px solid var(--ink)}
+.pr img{position:absolute;right:-10px;bottom:-24px;width:105px;transform:rotate(-8deg)}
+.signup{margin-top:30px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:#fff;border:3px solid var(--ink);border-radius:24px;padding:24px 26px}
+.signup p{margin:0;color:var(--soft)}
+.code{font-family:var(--round);font-size:18px;background:var(--navy);color:#fff;padding:1px 10px;border-radius:8px;letter-spacing:.06em}
+
+footer{border-top:3px solid var(--ink);background:#fff;margin-top:30px}
+footer .wrap{padding-top:34px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
+.socials{display:flex;flex-wrap:wrap;gap:10px}
+.socials a{font-weight:800;text-decoration:none;border:2px solid var(--ink);border-radius:12px;padding:8px 14px;background:#fff}
+.socials a:hover{background:#fff3c4}
+
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal.in{opacity:1;transform:none}
+
+@media (max-width:900px){
+  body::before{left:18px}
+  .wrap{padding:0 18px 0 34px}
+  nav .links{display:none}
+  nav .btn{margin-left:auto}
+  .hero{grid-template-columns:1fr;padding-top:34px}
+  .photo-zone{width:min(300px,80%);margin:10px auto 30px}
+  .foxy-peek{width:110px;right:-46px}
+  .foxy-note{display:none}
+  .diary,.works,.prices,.signup{grid-template-columns:1fr}
+  .mix{grid-template-columns:1fr 1fr}
+  .quiz{grid-template-columns:1fr}
+  .quiz .fx{margin:0 auto;width:140px;height:175px}
+  .sheet{padding:24px 20px 24px 50px}
+  .sheet::before{left:30px}
+  .grade{font-size:48px;right:20px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="img/foxy-yay.png" alt="">Жасмин · <b>English</b></a>
+    <div class="links">
+      <a href="#about">Обо мне</a>
+      <a href="#lesson">Уроки</a>
+      <a href="#works">Материалы</a>
+      <a href="#quiz">Контрольная</a>
+      <a href="#price">Цены</a>
+    </div>
+    <a class="btn" href="https://t.me/jasmin_jajaja" target="_blank" rel="noopener">Написать мне</a>
+  </div>
+</nav>
+
+<header class="wrap hero" id="top">
+  <div>
+    <span class="hello">Hi! Nice to meet you 👋</span>
+    <h1>Я Жасмин —<br><span class="mark">репетитор английского</span><br>для детей 1–5 класса</h1>
+    <p class="lead">Третий год учу младших школьников. Два года работала в онлайн-школе «Тетрика», сейчас занимаюсь со своими учениками — онлайн, один на один.</p>
+    <div class="ctas">
+      <a class="btn" href="https://t.me/jasmin_jajaja" target="_blank" rel="noopener">Записаться на пробный 🦊</a>
+      <a class="btn ghost" href="#quiz">Пройти контрольную</a>
+    </div>
+    <div class="chips">
+      <span class="chip">🏫 2 года в «Тетрике»</span>
+      <span class="chip">✏️ 3-й год преподаю</span>
+      <span class="chip">👧 1–5 класс</span>
+      <span class="chip">⏱ урок 55 минут</span>
+    </div>
+  </div>
+  <div class="photo-zone">
+    <div class="polaroid">
+      <span class="tape"></span>
+      <img src="img/photo.webp" alt="Жасмин, репетитор английского">
+      <div class="cap">this is me ✨</div>
+    </div>
+    <span class="foxy-note">мой помощник Фокси</span>
+    <img class="foxy-peek" src="img/foxy-yay.png" alt="Лисёнок Фокси">
+  </div>
+</header>
+
+<section class="wrap reveal" id="about">
+  <div class="sec-title"><h2>Обо мне</h2><span class="hand">коротко и по делу</span></div>
+  <div class="diary">
+    <div class="card">
+      <span class="stamp">опыт</span>
+      <div class="big">2 <small>года</small></div>
+      <h3>Репетитор в «Тетрике»</h3>
+      <p>Два года вела индивидуальные онлайн-уроки английского в онлайн-школе «Тетрика».</p>
+    </div>
+    <div class="card">
+      <span class="stamp" style="background:var(--blue)">сейчас</span>
+      <div class="big">3-й <small>год</small></div>
+      <h3>Свои ученики</h3>
+      <p>Занимаюсь с детьми 1–5 класса: с теми, кто только начинает, и с теми, кому нужно подтянуть школьную программу.</p>
+    </div>
+    <div class="card">
+      <span class="stamp" style="background:var(--pink)">канал</span>
+      <div class="big">🦊</div>
+      <h3>Foxy Steps</h3>
+      <p>Канал с лисёнком Фокси: уроки по мультфильмам, короткие ролики-тесты и бесплатные задания для детей.</p>
+    </div>
+  </div>
+</section>
+
+<section class="wrap reveal" id="lesson">
+  <div class="sec-title"><h2>Как проходят уроки</h2><span class="hand">честно — по-разному</span></div>
+  <div class="mix">
+    <div class="tile"><div class="em">🎬</div><h3>Мультики</h3><p>Смотрим отрывок и обсуждаем, кто что сказал.</p></div>
+    <div class="tile"><div class="em">🎮</div><h3>Игры</h3><p>Повторяем слова так, чтобы не было похоже на повторение.</p></div>
+    <div class="tile boring"><span class="sticky">да, бывает скучно</span><div class="em">📒</div><h3>Правила</h3><p>Разбираем грамматику и делаем упражнения. Без этого никак.</p></div>
+    <div class="tile"><div class="em">🏫</div><h3>Школа</h3><p>Подтягиваем то, что сейчас проходят в классе.</p></div>
+    <div class="tile"><div class="em">🗣️</div><h3>Говорим</h3><p>Строим фразы вслух и не боимся ошибиться.</p></div>
+  </div>
+  <div class="honest">
+    <img src="img/foxy-sleepy.png" alt="">
+    <p><b>Каждый урок — свой микс.</b> Бывают весёлые, с мультиком и игрой, а бывают обычные: правило, упражнения, повторение. Урок один на один, поэтому я подстраиваюсь под уровень, темп и интересы ребёнка, а не под «среднего по классу».</p>
+  </div>
+</section>
+
+<section class="wrap reveal" id="works">
+  <div class="sec-title"><h2>Что я делаю сама</h2><span class="hand">всё своими руками</span></div>
+  <div class="works">
+    <div class="work c1">
+      <div class="top"><span class="ico">🐷</span>Уроки по мультфильмам</div>
+      <div class="body">
+        <span class="tag">1–3 класс</span><span class="tag">15–20 мин</span>
+        <p>Серии «Свинки Пеппы» и «Бена и Холли», разобранные на интерактивный урок:</p>
+        <ul><li>10–13 новых слов с озвучкой</li><li>игра на запоминание и задания</li><li>мультик по частям с вопросами</li><li>автоматическая проверка ответов</li></ul>
+      </div>
+    </div>
+    <div class="work c2">
+      <div class="top"><span class="ico">🐉</span>Урок-игра: модальные глаголы</div>
+      <div class="body">
+        <span class="tag">4–5 класс</span><span class="tag">A1–A2</span>
+        <p>Can, must, have to, should, may — грамматика как приключение:</p>
+        <ul><li>6 островов, на каждом одно «заклинание»</li><li>собери предложение, найди ошибку</li><li>в финале — бой с драконом Ошибкусом</li><li>именной сертификат за прохождение</li></ul>
+      </div>
+    </div>
+    <div class="work c3">
+      <div class="top"><span class="ico">📱</span>Ролики с Фокси</div>
+      <div class="body">
+        <span class="tag">YouTube</span><span class="tag">TikTok</span><span class="tag">VK</span>
+        <p>Короткие тесты на частые ошибки: <i>I'm cold</i> или <i>I have a cold</i>, <i>many</i> или <i>much</i>, <i>two childs</i> или <i>two children</i>. Удобно смотреть вместе с ребёнком.</p>
+      </div>
+    </div>
+    <div class="work c4">
+      <div class="top"><span class="ico">🎅</span>Письмо Деду Морозу</div>
+      <div class="body">
+        <span class="tag">1–5 класс</span><span class="tag">бесплатно</span>
+        <p>Шаблон на английском: ребёнок вписывает имя, возраст и желание, а готовые фразы подсказывают, как это сказать. Для 1–2 класса — пять простых строчек, для 3–5 — посложнее.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap reveal" id="quiz">
+  <div class="sec-title"><h2>Контрольная на 4 вопроса</h2><span class="hand">оценку ставит красная ручка</span></div>
+  <div class="quiz">
+    <img class="fx" id="fx" src="img/foxy-think.png" alt="Фокси думает">
+    <div class="sheet">
+      <div class="grade" id="grade"></div>
+      <div class="q-count" id="qc"></div>
+      <div class="q-text" id="qt"></div>
+      <div class="opts" id="qo"></div>
+      <div class="pen" id="qe"></div>
+      <button class="btn qnext" id="qn"></button>
+    </div>
+  </div>
+</section>
+
+<section class="wrap reveal" id="price">
+  <div class="sec-title"><h2>Цены и запись</h2><span class="hand">без мелкого шрифта</span></div>
+  <div class="prices">
+    <div class="pr trial">
+      <div class="l">Пробный урок</div>
+      <div class="sum">500 ₽</div>
+      <p>Познакомимся, посмотрю уровень и расскажу, как будем заниматься.</p>
+    </div>
+    <div class="pr">
+      <div class="l">Разовый урок</div>
+      <div class="sum">900 ₽</div>
+      <p>55 минут, онлайн, один на один.</p>
+    </div>
+    <div class="pr pack">
+      <span class="flag">выгоднее</span>
+      <div class="l">Пакет из 10 уроков</div>
+      <div class="sum">850 ₽ <span>/ урок</span></div>
+      <p>8 500 ₽ за 10 уроков по 55 минут.</p>
+      <img src="img/foxy-proud.png" alt="">
+    </div>
+  </div>
+  <div class="signup">
+    <p>Напишите мне в Telegram — подберём время для пробного урока. А в канале Foxy Steps до Нового года по слову <span class="code">ЁЛКА</span> — бесплатный шаблон письма Деду Морозу 🎁</p>
+    <a class="btn" href="https://t.me/jasmin_jajaja" target="_blank" rel="noopener">@jasmin_jajaja →</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <div class="logo"><img src="img/foxy-headphones.png" alt="">Жасмин · <b>English</b></div>
+      <div style="color:var(--soft);margin-top:6px">Английский для детей 1–5 класса онлайн</div>
+    </div>
+    <div class="socials">
+      <a href="https://t.me/jasmin_jajaja" target="_blank" rel="noopener">Написать мне</a>
+      <a href="https://t.me/Foxy_Steps" target="_blank" rel="noopener">Канал Foxy Steps</a>
+      <a href="https://www.youtube.com/@Foxy_Steps" target="_blank" rel="noopener">YouTube</a>
+      <a href="https://vk.com/club239953100" target="_blank" rel="noopener">VK</a>
+      <a href="https://www.tiktok.com/@jasmin_11013" target="_blank" rel="noopener">TikTok</a>
+      <a href="https://www.threads.com/@englishteacher2274" target="_blank" rel="noopener">Threads</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const Q=[
+  {q:"Как сказать «мне холодно»?",o:["I have a cold","I'm cold"],a:1,e:"I'm cold — мне холодно, а I have a cold — «я простыл»"},
+  {q:"Как правильно: «два ребёнка»?",o:["two childs","two children"],a:1,e:"child → children, тут -s не нужен"},
+  {q:"Как позвать играть?",o:["Let's play!","Let's to play!"],a:0,e:"после let's — сразу глагол, без to"},
+  {q:"Как поздравить с Новым годом?",o:["With New Year!","Happy New Year!"],a:1,e:"With New Year — дословный перевод, так не говорят"}
+];
+const $=id=>document.getElementById(id), fx=$("fx");
+let i=0,score=0;
+function pose(p){fx.src="img/foxy-"+p+".png";fx.classList.remove("jump");void fx.offsetWidth;fx.classList.add("jump")}
+function show(){
+  const it=Q[i];pose("think");
+  $("qc").textContent="Задание "+(i+1)+" из "+Q.length;$("qt").textContent=it.q;$("qe").textContent="";$("qn").style.display="none";$("qo").innerHTML="";
+  it.o.forEach((t,k)=>{const b=document.createElement("button");b.className="opt";b.textContent=t;b.onclick=()=>pick(k,b);$("qo").appendChild(b)});
+}
+function pick(k,b){
+  const it=Q[i],bs=[...$("qo").children];bs.forEach(x=>x.disabled=true);
+  if(k===it.a){b.classList.add("ok");score++;pose("yay");$("qe").textContent="Верно! "+it.e}
+  else{b.classList.add("bad");bs[it.a].classList.add("ok");pose("oops");$("qe").textContent="Ошибка: "+it.e}
+  $("qn").textContent=i<Q.length-1?"Дальше →":"Узнать оценку →";$("qn").style.display="inline-flex";
+}
+function next(){
+  if(++i<Q.length) return show();
+  const g={4:["5","Ни одной ошибки — отлично!","proud"],3:["4","Хорошо! Одна ошибка — теперь она точно запомнится.","yay"],2:["3","Половина верно. Эти ошибки делают очень многие — их как раз разбираем на уроках.","think"]}[score]||["2","Ничего страшного: эти ошибки делают очень многие дети. Их как раз разбираем на уроках 😉","oops"];
+  $("qc").textContent="Итог: "+score+" из "+Q.length;$("qt").textContent="Оценка";$("qo").innerHTML="";$("qe").textContent=g[1];
+  $("grade").textContent=g[0];$("grade").classList.add("on");pose(g[2]);
+  $("qn").textContent="Переписать ↻";$("qn").onclick=()=>{i=0;score=0;$("grade").classList.remove("on");$("qn").onclick=next;show()};
+}
+$("qn").onclick=next;
+show();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
