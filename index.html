@@ -10,18 +10,18 @@
 <meta property="og:image" content="img/photo.webp">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Pangolin&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Balsamiq+Sans:wght@400;700&family=Pangolin&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
 <style>
 @font-face{font-family:"NunitoX";src:url(fonts/Nunito-ExtraBold.ttf) format("truetype");font-weight:800;font-display:swap}
 :root{
   --paper:#ffffff; --grid:#d6e4fb; --ink:#14224a; --soft:#56628a;
   --blue:#2f6bff; --navy:#1d3b8f; --mint:#2fc28a; --pink:#ff6fa0; --sun:#ffd23f; --sky:#5ec2ff; --red:#e8323c;
   --hand:"Pangolin","Comic Sans MS",cursive;
-  --round:"NunitoX","Nunito","Trebuchet MS",system-ui,sans-serif;
+  --round:"Balsamiq Sans","Comic Sans MS",system-ui,sans-serif;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{margin:0;color:var(--ink);font:17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+body{margin:0;color:var(--ink);font:500 17px/1.6 "Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
   background:var(--paper);
   background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
   background-size:24px 24px;}
@@ -29,7 +29,7 @@ body::before{content:"";position:fixed;top:0;bottom:0;left:56px;width:2px;backgr
 a{color:inherit}
 img{max-width:100%}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px 0 84px;position:relative;z-index:1}
-h1,h2,h3{font-family:var(--round);font-weight:800;line-height:1.15;margin:0}
+h1,h2,h3{font-family:var(--round);font-weight:700;line-height:1.15;margin:0}
 .hand{font-family:var(--hand)}
 .mark{background:linear-gradient(transparent 52%,var(--sun) 52%,var(--sun) 92%,transparent 92%);padding:0 .1em}
 .btn{display:inline-flex;align-items:center;gap:.5em;font-family:var(--round);font-weight:800;font-size:18px;text-decoration:none;
@@ -68,33 +68,33 @@ nav .btn{padding:8px 14px;font-size:15px;border-radius:12px;box-shadow:3px 3px 0
 .foxy-note::after{content:"↓";display:block;text-align:center;font-size:28px;line-height:1}
 @keyframes bob{50%{transform:rotate(3deg) translateY(-8px)}}
 
-section{padding:56px 0}
-.sec-title{display:flex;align-items:baseline;gap:14px;margin-bottom:28px;flex-wrap:wrap}
+section{padding:130px 0 40px}
+.sec-title{display:flex;align-items:baseline;gap:14px;margin-bottom:46px;flex-wrap:wrap}
 .sec-title h2{font-size:clamp(30px,3.6vw,42px)}
 .sec-title .hand{font-size:24px;color:var(--pink);transform:rotate(-2deg)}
 
-.diary{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
-.card{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:22px;box-shadow:5px 5px 0 var(--ink);position:relative}
+.diary{display:grid;grid-template-columns:repeat(3,1fr);gap:34px}
+.card{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:30px 26px 26px;box-shadow:5px 5px 0 var(--ink);position:relative}
 .card h3{font-size:22px;margin-bottom:8px}
 .card p{margin:0;color:var(--soft)}
 .big{font-family:var(--round);font-size:58px;line-height:1;color:var(--blue)}
 .big small{font-size:22px;color:var(--ink)}
 .stamp{position:absolute;top:-16px;right:16px;font-family:var(--hand);font-size:19px;background:var(--mint);color:#fff;border:2px solid var(--ink);border-radius:10px;padding:1px 10px;transform:rotate(5deg)}
 
-.mix{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.tile{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:18px 16px;position:relative}
+.mix{display:grid;grid-template-columns:repeat(3,1fr);gap:34px 30px}
+.tile{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:24px 22px;position:relative;box-shadow:5px 5px 0 var(--ink)}
 .tile .em{font-size:36px}
-.tile h3{font-size:18px;margin:6px 0 6px}
+.tile h3{font-size:22px;margin:8px 0 6px}
 .tile p{margin:0;color:var(--soft);font-size:15px}
 .tile:nth-child(odd){transform:rotate(-1deg)}.tile:nth-child(even){transform:rotate(1deg)}
 .tile.boring{background:#fff8d6}
 .tile .sticky{position:absolute;top:-14px;left:12px;font-family:var(--hand);font-size:16px;background:var(--ink);color:var(--sun);border-radius:8px;padding:0 8px;transform:rotate(-4deg);white-space:nowrap}
-.honest{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;margin-top:30px;background:#fff;border:3px dashed var(--ink);border-radius:22px;padding:18px 22px}
-.honest img{width:96px;height:120px;object-fit:contain}
-.honest p{margin:0;font-size:18px}
+.honest{display:grid;grid-template-columns:70px 1fr;gap:14px;align-items:center;margin-top:0;background:#fff;border:3px dashed var(--ink);border-radius:22px;padding:18px 22px}
+.honest img{width:70px;height:90px;object-fit:contain}
+.honest p{margin:0;font-size:16px}
 .honest b{font-family:var(--round)}
 
-.works{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
+.works{display:grid;grid-template-columns:repeat(2,1fr);gap:34px}
 .work{background:#fff;border:3px solid var(--ink);border-radius:22px;overflow:hidden;box-shadow:5px 5px 0 var(--ink);display:flex;flex-direction:column}
 .work .top{padding:20px 22px;color:#fff;display:flex;align-items:center;gap:14px;font-family:var(--round);font-size:22px;font-weight:800;border-bottom:3px solid var(--ink)}
 .work .top .ico{font-size:38px}
@@ -123,7 +123,7 @@ section{padding:56px 0}
 .grade.on{transform:rotate(-12deg) scale(1)}
 .grade::after{content:"";position:absolute;inset:-4px -16px;border:3px solid var(--red);border-radius:50%;transform:rotate(10deg)}
 
-.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;align-items:stretch}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:34px;align-items:stretch}
 .pr{border:3px solid var(--ink);border-radius:24px;padding:26px;background:#fff;box-shadow:5px 5px 0 var(--ink);position:relative;overflow:hidden}
 .pr .l{font-family:var(--round);font-size:19px}
 .pr .sum{font-family:var(--round);font-size:56px;line-height:1;margin:14px 0 8px}
@@ -135,11 +135,11 @@ section{padding:56px 0}
 .pr.pack p{color:rgba(255,255,255,.9);max-width:60%}
 .pr.pack .flag{position:absolute;top:18px;right:-38px;background:var(--pink);color:#fff;font:800 13px var(--round);padding:4px 44px;transform:rotate(35deg);border-block:2px solid var(--ink)}
 .pr img{position:absolute;right:-10px;bottom:-24px;width:105px;transform:rotate(-8deg)}
-.signup{margin-top:30px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:#fff;border:3px solid var(--ink);border-radius:24px;padding:24px 26px}
+.signup{margin-top:40px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:#fff;border:3px solid var(--ink);border-radius:24px;padding:24px 26px}
 .signup p{margin:0;color:var(--soft)}
 .code{font-family:var(--round);font-size:18px;background:var(--navy);color:#fff;padding:1px 10px;border-radius:8px;letter-spacing:.06em}
 
-footer{border-top:3px solid var(--ink);background:#fff;margin-top:30px}
+footer{border-top:3px solid var(--ink);background:#fff;margin-top:90px}
 footer .wrap{padding-top:34px;padding-bottom:40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between}
 .socials{display:flex;flex-wrap:wrap;gap:10px}
 .socials a{font-weight:800;text-decoration:none;border:2px solid var(--ink);border-radius:12px;padding:8px 14px;background:#fff}
@@ -158,7 +158,8 @@ footer .wrap{padding-top:34px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
   .foxy-peek{width:110px;right:-46px}
   .foxy-note{display:none}
   .diary,.works,.prices,.signup{grid-template-columns:1fr}
-  .mix{grid-template-columns:1fr 1fr}
+  .mix{grid-template-columns:1fr}
+  section{padding:70px 0 20px}
   .quiz{grid-template-columns:1fr}
   .quiz .fx{margin:0 auto;width:140px;height:175px}
   .sheet{padding:24px 20px 24px 50px}
@@ -243,10 +244,10 @@ footer .wrap{padding-top:34px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
     <div class="tile boring"><span class="sticky">да, бывает скучно</span><div class="em">📒</div><h3>Правила</h3><p>Разбираем грамматику и делаем упражнения. Без этого никак.</p></div>
     <div class="tile"><div class="em">🏫</div><h3>Школа</h3><p>Подтягиваем то, что сейчас проходят в классе.</p></div>
     <div class="tile"><div class="em">🗣️</div><h3>Говорим</h3><p>Строим фразы вслух и не боимся ошибиться.</p></div>
-  </div>
   <div class="honest">
     <img src="img/foxy-sleepy.png" alt="">
-    <p><b>Каждый урок — свой микс.</b> Бывают весёлые, с мультиком и игрой, а бывают обычные: правило, упражнения, повторение. Урок один на один, поэтому я подстраиваюсь под уровень, темп и интересы ребёнка, а не под «среднего по классу».</p>
+    <p><b>Каждый урок — свой микс.</b> Урок один на один, поэтому подстраиваюсь под уровень, темп и интересы ребёнка.</p>
+  </div>
   </div>
 </section>
 
