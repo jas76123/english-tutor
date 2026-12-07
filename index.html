@@ -31,6 +31,9 @@ img{max-width:100%}
 .wrap{max-width:1080px;margin:0 auto;padding:0 24px 0 84px;position:relative;z-index:1}
 h1,h2,h3{font-family:var(--round);font-weight:700;line-height:1.15;margin:0}
 .hand{font-family:var(--hand)}
+.face{width:1.4em;height:auto;vertical-align:middle;display:inline-block}
+.face.lg{width:44px}
+.face.xl{width:66px}
 .mark{background:linear-gradient(transparent 52%,var(--sun) 52%,var(--sun) 92%,transparent 92%);padding:0 .1em}
 .btn{display:inline-flex;align-items:center;gap:.5em;font-family:var(--round);font-weight:800;font-size:18px;text-decoration:none;
   padding:14px 22px;border:3px solid var(--ink);border-radius:16px;background:var(--blue);color:#fff;box-shadow:4px 4px 0 var(--ink);
@@ -41,13 +44,13 @@ h1,h2,h3{font-family:var(--round);font-weight:700;line-height:1.15;margin:0}
 
 nav{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.93);backdrop-filter:blur(6px);border-bottom:3px solid var(--ink)}
 nav .wrap{display:flex;align-items:center;gap:22px;height:64px}
-.logo{font-family:var(--round);font-weight:800;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo{font-family:var(--round);font-weight:800;font-size:20px;text-decoration:none;display:flex;align-items:center;gap:8px;white-space:nowrap}
 .logo img{width:34px;height:42px;object-fit:contain}
 .logo b{color:var(--blue)}
 nav .links{display:flex;gap:18px;margin-left:auto;font-weight:600}
 nav .links a{text-decoration:none}
 nav .links a:hover{color:var(--blue)}
-nav .btn{padding:8px 14px;font-size:15px;border-radius:12px;box-shadow:3px 3px 0 var(--ink)}
+nav .btn{padding:8px 14px;font-size:15px;border-radius:12px;box-shadow:3px 3px 0 var(--ink);white-space:nowrap}
 
 .hero{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;padding:56px 0 40px}
 .hello{font-family:var(--hand);font-size:30px;color:var(--blue);transform:rotate(-3deg);display:inline-block;margin-bottom:8px}
@@ -64,7 +67,7 @@ nav .btn{padding:8px 14px;font-size:15px;border-radius:12px;box-shadow:3px 3px 0
 .polaroid .cap{position:absolute;bottom:12px;left:0;right:0;text-align:center;font-family:var(--hand);font-size:26px}
 .tape{position:absolute;width:110px;height:30px;background:rgba(94,194,255,.6);top:-14px;left:50%;transform:translateX(-50%) rotate(-4deg);border:1px dashed rgba(0,0,0,.15)}
 .foxy-peek{position:absolute;width:150px;right:-70px;bottom:-34px;transform:rotate(6deg);filter:drop-shadow(3px 3px 0 rgba(0,0,0,.12));animation:bob 3.2s ease-in-out infinite}
-.foxy-note{position:absolute;right:-175px;bottom:160px;font-family:var(--hand);font-size:21px;color:var(--navy);transform:rotate(8deg);white-space:nowrap}
+.foxy-note{position:absolute;right:-150px;bottom:165px;width:120px;text-align:center;line-height:1.1;font-family:var(--hand);font-size:21px;color:var(--navy);transform:rotate(8deg)}
 .foxy-note::after{content:"↓";display:block;text-align:center;font-size:28px;line-height:1}
 @keyframes bob{50%{transform:rotate(3deg) translateY(-8px)}}
 
@@ -85,7 +88,7 @@ section.wrap{padding-top:120px;padding-bottom:10px}
 .tile{background:#fff;border:3px solid var(--ink);border-radius:20px;padding:24px 22px;position:relative;box-shadow:5px 5px 0 var(--ink)}
 .tile .em{font-size:36px}
 .tile h3{font-size:22px;margin:8px 0 6px}
-.tile p{margin:0;color:var(--soft);font-size:15px}
+.tile p{margin:0;color:var(--soft);font-size:16px}
 .tile:nth-child(odd){transform:rotate(-1deg)}.tile:nth-child(even){transform:rotate(1deg)}
 .tile.boring{background:#fff8d6}
 .tile .sticky{position:absolute;top:-14px;left:12px;font-family:var(--hand);font-size:16px;background:var(--ink);color:var(--sun);border-radius:8px;padding:0 8px;transform:rotate(-4deg);white-space:nowrap}
@@ -132,7 +135,7 @@ section.wrap{padding-top:120px;padding-bottom:10px}
 .pr.trial{background:var(--sun)}
 .pr.trial p{color:var(--ink)}
 .pr.pack{background:var(--blue);color:#fff;transform:rotate(-1.5deg)}
-.pr.pack p{color:rgba(255,255,255,.9);max-width:60%}
+.pr.pack p{color:rgba(255,255,255,.9);max-width:70%}
 .pr.pack .flag{position:absolute;top:18px;right:-38px;background:var(--pink);color:#fff;font:800 13px var(--round);padding:4px 44px;transform:rotate(35deg);border-block:2px solid var(--ink)}
 .pr img{position:absolute;right:-10px;bottom:-24px;width:105px;transform:rotate(-8deg)}
 .signup{margin-top:40px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center;background:#fff;border:3px solid var(--ink);border-radius:24px;padding:24px 26px}
@@ -157,14 +160,28 @@ footer .wrap{padding-top:34px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
   .photo-zone{width:min(300px,80%);margin:10px auto 30px}
   .foxy-peek{width:110px;right:-46px}
   .foxy-note{display:none}
-  .diary,.works,.prices,.signup{grid-template-columns:1fr}
-  .mix{grid-template-columns:1fr}
+  .diary,.mix,.works{grid-template-columns:1fr 1fr;gap:28px}
+  .diary .card:last-child{grid-column:1/-1}
+  .signup{grid-template-columns:1fr}
+  .signup .btn{justify-self:start}
+  .prices{grid-template-columns:1fr 1fr}
+  .pr.pack{grid-column:1/-1}
+  .pr.pack p{max-width:none}
   section.wrap{padding-top:80px;padding-bottom:0}
   .quiz{grid-template-columns:1fr}
   .quiz .fx{margin:0 auto;width:140px;height:175px}
   .sheet{padding:24px 20px 24px 50px}
   .sheet::before{left:30px}
   .grade{font-size:48px;right:20px}
+}
+@media (max-width:640px){
+  .diary,.mix,.works,.prices{grid-template-columns:1fr}
+  .diary .card:last-child{grid-column:auto}
+  .pr.pack{grid-column:auto}
+  .logo{font-size:17px}
+  .logo img{width:28px;height:35px}
+  nav .wrap{gap:10px}
+  .pr.pack{transform:none}
 }
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 </style>
@@ -191,7 +208,7 @@ footer .wrap{padding-top:34px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
     <h1>Я Жасмин —<br><span class="mark">репетитор английского</span><br>для детей 1–5 класса</h1>
     <p class="lead">Третий год учу младших школьников. Два года работала в онлайн-школе «Тетрика», сейчас занимаюсь со своими учениками — онлайн, один на один.</p>
     <div class="ctas">
-      <a class="btn" href="https://t.me/jasmin_jajaja" target="_blank" rel="noopener">Записаться на пробный 🦊</a>
+      <a class="btn" href="https://t.me/jasmin_jajaja" target="_blank" rel="noopener">Записаться на пробный <img class="face" src="img/foxy-face.png" alt=""></a>
       <a class="btn ghost" href="#quiz">Пройти контрольную</a>
     </div>
     <div class="chips">
@@ -229,7 +246,7 @@ footer .wrap{padding-top:34px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
     </div>
     <div class="card">
       <span class="stamp" style="background:var(--pink)">канал</span>
-      <div class="big">🦊</div>
+      <div class="big"><img class="face xl" src="img/foxy-face.png" alt=""></div>
       <h3>Foxy Steps</h3>
       <p>Канал с лисёнком Фокси: уроки по мультфильмам, короткие ролики-тесты и бесплатные задания для детей.</p>
     </div>
@@ -278,7 +295,7 @@ footer .wrap{padding-top:34px;padding-bottom:40px;display:flex;flex-wrap:wrap;ga
       </div>
     </div>
     <div class="work c3">
-      <div class="top"><span class="ico">🦊</span>Бесплатно в канале</div>
+      <div class="top"><span class="ico"><img class="face lg" src="img/foxy-face.png" alt=""></span>Бесплатно в канале</div>
       <div class="body">
         <span class="tag">Telegram</span><span class="tag">YouTube</span><span class="tag">TikTok</span><span class="tag">VK</span>
         <p>Короткие ролики с Фокси про частые ошибки (<i>I'm cold</i> или <i>I have a cold</i>, <i>many</i> или <i>much</i>), готовые уроки по мультфильмам и шаблон письма Деду Морозу на английском.</p>
